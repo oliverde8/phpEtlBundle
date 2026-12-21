@@ -28,3 +28,9 @@ services:
     autowire: true
     tags:
       - { name: etl.rule }
+
+  Oliverde8\Component\RuleEngine\Rules\Constant:
+    class: Oliverde8\Component\RuleEngine\Rules\Constant
+    autowire: true
+    tags:
+      - { name: etl.rule }
